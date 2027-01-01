@@ -1,7 +1,7 @@
 /* Service worker för "Djup bål och hållning".
    Gör appen installerbar och fullt offline efter första besöket.
    Strategi: stale-while-revalidate – servera från cache direkt, uppdatera i bakgrunden. */
-const CACHE = 'djupbal-v1';
+const CACHE = 'djupbal-v2';
 const CORE = [
   './',
   './index.html',
